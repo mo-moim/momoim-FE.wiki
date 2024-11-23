@@ -12,7 +12,7 @@
 | chore     | 빌드 작업, 패키지 매니저 설정 등   |
 
 ```
-< Commit 예시 >
+< Commit Message 예시 >
 
 # 기능 추가
 feat: 회원가입 유효성 검사 추가
