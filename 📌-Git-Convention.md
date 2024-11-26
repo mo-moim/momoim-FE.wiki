@@ -10,6 +10,7 @@
 | test     | 테스트 코드 추가/수정   |
 | comment    | 필요한 주석 추가/수정   |
 | chore     | 빌드 작업, 패키지 매니저 설정 등   |
+| setting     | 개발 환경 셋팅   |
 
 ```
 < Commit Message 예시 >
