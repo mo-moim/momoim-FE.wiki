@@ -40,7 +40,7 @@ chore: eslint 설정 업데이트
 ```
 main : 최종 배포 브랜치
 
-develop : 기능 개발 환경 브랜치
+dev : 기능 개발 환경 브랜치
 
 feature/페이지or기능 : 맡은 페이지 or 기능 단위의 브랜치
 ex) feature/auth, feature/mypage, feature/review
